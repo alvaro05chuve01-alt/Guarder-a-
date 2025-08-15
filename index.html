@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardería Infantil "Mi Rinconcito Feliz""</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Guardería Infantil Mi Rinconcito Feliz</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-text">
+            <h2>Donde cada niño florece</h2>
+            <p>Un lugar seguro y divertido para el desarrollo de tus pequeños.</p>
+        </div>
+    </section>
+
+    <main>
+        <section id="sobre-nosotros">
+            <div class="container">
+                <h2>Sobre Nosotros</h2>
+                <div class="content">
+                    <img src="maestra.png" alt="Maestra con niños" class="teacher-image">
+                    <p>En la Guardería Infantil NIÑO FELIZ, creemos en el poder del juego como herramienta principal de aprendizaje. Nuestro equipo de profesionales está dedicado a crear un ambiente cálido, seguro y estimulante donde cada niño pueda desarrollar su potencial al máximo. Fomentamos la curiosidad, la creatividad y los valores fundamentales desde los primeros años.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <div class="container">
+                <h2>Nuestros Servicios</h2>
+                <div class="service-cards">
+                    <div class="card">
+                        <h3>Cuidado Diario</h3>
+                        <p>Ofrecemos un programa de día completo con actividades educativas y recreativas.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Talleres Creativos</h3>
+                        <p>Estimulamos la imaginación a través del arte, la música y el teatro.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Apoyo Pedagógico</h3>
+                        <p>Contamos con profesionales para el seguimiento individual del desarrollo de cada niño.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <div class="container">
+                <h2>Galería de Momentos Felices</h2>
+                <div class="image-gallery">
+                    <img src="niños con bloque.png" alt="Niño jugando con bloques" onclick="openModal('images/nino1.jpg')">
+                    <img src="niña pintando.png" alt="Niña pintando" onclick="openModal('images/nino2.jpg')">
+                    <img src="niño jugando.png" alt="Niños en el patio" onclick="openModal('images/nino3.jpg')">
+                    <img src="niños leyendo.png" alt="Niños leyendo un cuento" onclick="openModal('images/nino4.jpg')">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <div class="container">
+                <h2>Contacto</h2>
+                <form id="contact-form">
+                    <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                    <input type="email" id="email" placeholder="Tu Correo Electrónico" required>
+                    <textarea id="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Guardería Infantil NIÑO FELIZ. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Modal para la galería de imágenes -->
+    <div id="myModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
